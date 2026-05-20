@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dijital Denge Raporu</title>
+    <link rel="stylesheet" href="{{STIL_DOSYASI}}">
+</head>
+<body>
+    <div class="sayfa">
+        <div class="hero">
+            <p class="etiket">Dijital Denge</p>
+            <h1>{{BASLIK}}</h1>
+            <p class="tarih">{{TARIH}}</p>
+            <p class="aciklama">{{ACIKLAMA}}</p>
+        </div>
+
+        <div class="{{OZET_SINIFI}}">
+            <div class="kart"><span>Toplam Sure</span><strong>{{TOPLAM_SURE}}</strong></div>
+            {{GUNLUK_KARTI}}
+        </div>
+
+        <div class="icerik">
+            {{SOL_BOLUM}}
+            {{SAG_BOLUM}}
+        </div>
+    </div>
+</body>
+</html>

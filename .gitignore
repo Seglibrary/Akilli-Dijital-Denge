@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.obj
+*.log
+.vscode/
+ekran_suresi_veri.txt

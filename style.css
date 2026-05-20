@@ -1,0 +1,277 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1f2937;
+    min-height: 100vh;
+}
+
+.sayfa {
+    width: min(1080px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 32px 0 40px;
+}
+
+.hero {
+    margin-bottom: 22px;
+}
+
+.etiket {
+    display: inline-block;
+    margin: 0 0 10px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #e8f0fb;
+    color: #355b8c;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    margin: 0 0 6px;
+    font-size: clamp(28px, 3vw, 40px);
+    line-height: 1.1;
+    color: #0f172a;
+}
+
+.tarih {
+    margin: 0 0 10px;
+    color: #64748b;
+    font-size: 15px;
+}
+
+.aciklama {
+    margin: 0;
+    max-width: 680px;
+    color: #475569;
+    font-size: 16px;
+}
+
+.ozet-kartlari {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.tek-kart {
+    grid-template-columns: minmax(0, 320px);
+}
+
+.kart,
+.panel {
+    background: #ffffff;
+    border: 1px solid #dbe4ee;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.kart {
+    padding: 18px 20px;
+}
+
+.kart span {
+    display: block;
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.kart strong {
+    font-size: 24px;
+    color: #0f172a;
+}
+
+.icerik {
+    display: grid;
+    grid-template-columns: 1.2fr 0.9fr;
+    gap: 16px;
+}
+
+.panel {
+    padding: 20px;
+}
+
+.panel h2 {
+    margin: 0 0 16px;
+    font-size: 22px;
+    color: #0f172a;
+}
+
+.pasta-icerik {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 20px;
+}
+
+.pasta-panel,
+.legend-panel {
+    min-height: 360px;
+}
+
+.pasta-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pasta-grafik {
+    width: min(280px, 75vw);
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+    border: 8px solid #ffffff;
+}
+
+.legend-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.legend-item {
+    display: grid;
+    grid-template-columns: 18px 1fr;
+    gap: 12px;
+    align-items: start;
+    padding: 12px 0;
+    border-bottom: 1px solid #e8eef5;
+}
+
+.legend-item:last-child {
+    border-bottom: none;
+}
+
+.legend-color {
+    display: block;
+    width: 18px;
+    height: 18px;
+    border-radius: 999px;
+    margin-top: 4px;
+}
+
+.legend-item strong {
+    display: block;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.legend-item p {
+    margin: 0;
+    color: #64748b;
+}
+
+.grafik-alani {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.grafik-satiri {
+    display: grid;
+    grid-template-columns: 160px 1fr 110px;
+    align-items: center;
+    gap: 14px;
+}
+
+.grafik-etiket,
+.grafik-deger {
+    font-size: 15px;
+}
+
+.grafik-etiket {
+    color: #1e293b;
+    font-weight: 600;
+}
+
+.grafik-deger {
+    text-align: right;
+    color: #355b8c;
+    font-weight: 600;
+}
+
+.grafik-cubuk-zemin {
+    position: relative;
+    height: 18px;
+    border-radius: 999px;
+    background: #e8eef5;
+    overflow: hidden;
+}
+
+.grafik-cubuk {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #4f86c6 0%, #7fb3d5 100%);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead th {
+    text-align: left;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 0 0 14px;
+    border-bottom: 1px solid #dbe4ee;
+}
+
+tbody td {
+    padding: 13px 0;
+    border-bottom: 1px solid #edf2f7;
+    color: #1f2937;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody td:last-child {
+    color: #355b8c;
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .ozet-kartlari,
+    .icerik,
+    .pasta-icerik {
+        grid-template-columns: 1fr;
+    }
+
+    .grafik-satiri {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .grafik-deger {
+        text-align: left;
+    }
+}
+
+@media (max-width: 560px) {
+    .sayfa {
+        width: min(100% - 24px, 1120px);
+        padding-top: 20px;
+    }
+
+    .panel,
+    .kart {
+        padding: 18px;
+        border-radius: 14px;
+    }
+
+    .pasta-panel,
+    .legend-panel {
+        min-height: auto;
+    }
+
+    .pasta-grafik {
+        width: min(260px, 80vw);
+    }
+}
